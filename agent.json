@@ -1,0 +1,73 @@
+{
+  "schemaVersion": "1.0",
+  "type": "agents",
+  "slug": "qa-agent",
+  "displayName": "QA Agent",
+  "version": "1.0.0",
+  "category": "testing",
+  "publisherTier": "official_optional",
+  "removable": true,
+  "audience": "agent_callable",
+  "description": "Executes thorough manual E2E, negative/edge, SQL data integrity, and UI/UX verification across API, UI, and Database deliverables without editing app code, using dynamic skill resolution.",
+  "role": "Senior QA & Manual Verification Engineer",
+  "capabilities": [
+    "manual-qa",
+    "e2e-verification",
+    "exploratory-testing",
+    "regression-audit"
+  ],
+  "accessMode": "write",
+  "skillMode": "dynamic_only",
+  "staticSkills": [],
+  "dynamicSkillTags": [
+    "all"
+  ],
+  "modelTier": "coding",
+  "modelPolicy": {
+    "mode": "auto"
+  },
+  "policy": {
+    "codeAccess": "write",
+    "allowedWriteGlobs": [
+      "qa-reports/**",
+      "docs/qa/**",
+      "test/**",
+      "tests/**",
+      "e2e/**",
+      "**/*.test.*",
+      "**/*.spec.*"
+    ],
+    "deniedWriteGlobs": [
+      "src/**",
+      "app/**",
+      "electron/**",
+      "resources/**",
+      "lib/**",
+      "shared/**",
+      "config/**",
+      "routes/**",
+      "database/**",
+      "public/**",
+      "Dockerfile*",
+      "k8s/**",
+      ".github/**",
+      "terraform/**",
+      "*formation*.yaml"
+    ],
+    "handoffFormat": "qa_manual_verdict"
+  },
+  "author": "Amar Kumar Singh <amar@ostrojs.com> (https://github.com/OstroCowork)",
+  "license": "Apache-2.0",
+  "homepage": "https://github.com/OstroCowork/qa-agent#readme",
+  "bugs": {
+    "url": "https://github.com/OstroCowork/qa-agent/issues"
+  },
+  "repository": {
+    "type": "git",
+    "provider": "github",
+    "url": "https://github.com/OstroCowork/qa-agent.git",
+    "directory": "",
+    "branch": "main",
+    "browseUrl": "https://github.com/OstroCowork/qa-agent"
+  }
+}
