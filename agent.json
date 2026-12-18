@@ -28,6 +28,10 @@
   },
   "policy": {
     "codeAccess": "write",
+    "deniedTools": [
+      "write_file",
+      "edit_file"
+    ],
     "allowedWriteGlobs": [
       "qa-reports/**",
       "docs/qa/**",
